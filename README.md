@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ikram Elahi Hashmi
 
-<!--
-**ikramhashmi/ikramhashmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer | AI Developer | Aspiring SOC Analyst
 
-Here are some ideas to get you started:
+I am a software engineer from Pakistan, now focused on cybersecurity. I build AI applications in Python, machine learning projects, and chatbots, and I am training toward a SOC analyst role, starting with the Google Cybersecurity Certificate, then Security+ and cloud security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- Medical Chatbot, a medical question and answer chatbot using retrieval over a medical textbook
+- AI PostCast, turns text and PDFs into podcast audio
+- SMS Spam Detection, a spam classifier web app with trained models
+- Generative AI with Groq and LangChain
+- ERPNext tender management app for a real client
+
+## What I am learning now
+
+- Google Cybersecurity Certificate
+- SOC analysis, SIEM, and incident response
+- Cloud security, Azure, SC-500 next
+
+## Connect
+
+- LinkedIn: https://www.linkedin.com/in/ikramhashmi
