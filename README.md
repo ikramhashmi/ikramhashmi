@@ -12,6 +12,10 @@ I am a software engineer from Pakistan, now focused on cybersecurity. I build AI
 - Generative AI with Groq and LangChain
 - ERPNext tender management app for a real client
 
+## Case Studies
+
+- [ERPNext + AI Tender Platform for Profornitura Italia SRL (PDF)](profornitura-erp-case-study.pdf) — Configured the ERPNext core, built the Timeline AI backend, set up Google Workspace and email security, and wrote the client guide for an Italian public tender company, July to November 2025.
+
 ## What I am learning now
 
 - Google Cybersecurity Certificate
