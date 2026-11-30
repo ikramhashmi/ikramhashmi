@@ -7,7 +7,7 @@ I am a software engineer from Pakistan, now focused on cybersecurity. I build AI
 ## What I build
 
 - Medical Chatbot, a medical question and answer chatbot using retrieval over a medical textbook
-- AI PostCast, turns text and PDFs into podcast audio
+- AI-Podcast-Generator, turns text and PDFs into podcast audio
 - SMS Spam Detection, a spam classifier web app with trained models
 - Generative AI with Groq and LangChain
 - ERPNext tender management app for a real client
